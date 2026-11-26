@@ -14,4 +14,10 @@ public class DemoFailureController {
                 "This is a deliberate failure from the SignalLens demo application"
         );
     }
+    @GetMapping("/null-pointer")
+    public String triggerNullPointerFailure() {
+        throw new NullPointerException(
+                "This is a deliberate null pointer failure from the SignalLens demo application"
+        );
+    }
 }
